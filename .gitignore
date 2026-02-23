@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Testing
+coverage/
+
+# Production
+dist/
+build/
+
+# Environment Variables
+.env
+.env.local
+.env.production
+.env.development
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor folders
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Database
+server/prisma/dev.db
+server/prisma/dev.db-journal
+server/prisma/db-backup.json
+
+# Uploads (user-generated files)
+server/uploads/
+
+# Lock files (regenerated on install)
+package-lock.json
+app/package-lock.json
+server/package-lock.json
+
+# Gemini / Agent artifacts
+.gemini/
+.agent/
