@@ -1,0 +1,210 @@
+[
+    {
+        "id": "p1",
+        "title": "The Penguin Journey: Breaking Barriers in Antarctica",
+        "excerpt": "The incredible true story of how grit and adaptation are universal, from the ice caps to the sports arena. A lesson in resilience.",
+        "image": "/images/penguin_journey_cover.png",
+        "author": {
+            "name": "Editorial Desk"
+        },
+        "category": "Inspiration",
+        "type": "article",
+        "createdAt": "2026-02-23T10:00:00Z",
+        "content": "# Lessons from the Ice: What Athletes Can Learn from Nature's Greatest Survivors\n\nIn the harshest environment on Earth, where temperatures drop to -60°C and winds howl at 200 km/h, one creature thrives against all odds. The emperor penguin's journey across the Antarctic ice offers profound lessons for athletes at every level."
+    },
+    {
+        "id": "p2",
+        "title": "Coach Sunita's Empty Facility: A Solved Problem",
+        "excerpt": "How one booking app transformed a barren badminton court into a thriving academy in just 3 months. The power of digital visibility.",
+        "image": "/images/coach_sunita_court.png",
+        "author": {
+            "name": "Case Study"
+        },
+        "category": "Success Stories",
+        "type": "article",
+        "createdAt": "2026-02-23T11:00:00Z",
+        "content": "# From Empty Courts to Full Sessions: A Coach's Digital Transformation\n\nWhen Coach Sunita Reddy opened her badminton academy in the outskirts of Hyderabad, she had world-class facilities, international coaching certifications, and a burning passion to develop young talent. What she didn't have was students."
+    },
+    {
+        "id": "p3",
+        "title": "Telangana's Boxing Prodigy: Nikhat Zareen's Journey",
+        "excerpt": "From the streets of Nizamabad to becoming a World Champion. A story of grit, determination, and breaking barriers.",
+        "image": "/images/telangana_boxer.png",
+        "author": {
+            "name": "Editorial Desk"
+        },
+        "category": "Athlete Stories",
+        "type": "article",
+        "createdAt": "2026-02-23T12:00:00Z",
+        "content": "# From Nizamabad to World Champion: The Nikhat Zareen Story\n\nIn the bylanes of Nizamabad, Telangana, a young girl once fought for the right to box. Today, Nikhat Zareen stands as a world champion, her journey a testament to talent, determination, and the refusal to accept limitations placed on her."
+    },
+    {
+        "id": "p4",
+        "title": "SocioSports Podcast: The Hyderabad Badminton Factory",
+        "excerpt": "National coaches discuss how Hyderabad became India's badminton capital and the future of the sport.",
+        "image": "/images/podcast_hub.png",
+        "author": {
+            "name": "Host: Vikram R."
+        },
+        "category": "Podcasts",
+        "type": "video",
+        "createdAt": "2026-02-23T13:00:00Z",
+        "content": "# The Hyderabad Badminton Factory: How a City Became India's Shuttle Capital\n\nIn this episode of the SocioSports Podcast, we sit down with three legendary coaches who shaped Hyderabad's badminton revolution: Coach Arif, Coach Ganguly Prasad, and Coach Ilyas."
+    },
+    {
+        "id": "p5",
+        "title": "The Future of Indian Football: Grassroots in Rural Telangana",
+        "excerpt": "How local scouting programs are identifying talent in the smallest villages of the state.",
+        "image": "/images/rural_football.png",
+        "author": {
+            "name": "Sanjeev Kumar"
+        },
+        "category": "Articles",
+        "type": "article",
+        "createdAt": "2026-02-23T14:00:00Z",
+        "content": "# Scouting the Villages: Telangana's Football Revolution\n\nIn a village of 3,000 people, 150 kilometers from Hyderabad, a 14-year-old boy runs across a dusty ground. His feet move with a grace that catches the eye. He doesn't know it yet, but scouts are watching."
+    },
+    {
+        "id": "p6",
+        "title": "Mastering the Smash: Training at Gachibowli Stadium",
+        "excerpt": "A professional guide to advanced badminton techniques used by elite athletes in Hyderabad.",
+        "image": "/images/badminton_action.png",
+        "author": {
+            "name": "Coach Anjali M."
+        },
+        "category": "Articles",
+        "type": "article",
+        "createdAt": "2026-02-23T15:00:00Z",
+        "content": "# The Perfect Smash: Technical Mastery in Badminton\n\nThe smash is badminton's most aggressive shot—a declaration of intent that says 'this rally ends now.' But for all its power, the smash is primarily about technique. Understanding this separates players who hit hard from players who hit effectively."
+    },
+    {
+        "id": "p7",
+        "title": "From Street Cricket to National Selection - Rajesh Kumar's Journey",
+        "excerpt": "A powerful story of determination, community support, and raw talent meeting opportunity.",
+        "image": "/images/blog/cricket-story.jpg",
+        "author": {
+            "name": "SocioSports Editorial"
+        },
+        "category": "Athlete Stories",
+        "type": "article",
+        "createdAt": "2026-02-24T09:00:00Z",
+        "content": "A powerful story of determination, community support, and raw talent meeting opportunity. Rajesh Kumar's journey from Mumbai's streets to Maharashtra Ranji Trophy team."
+    },
+    {
+        "id": "p8",
+        "title": "5 Mobility Exercises Every Athlete Should Master",
+        "excerpt": "Professional-grade mobility exercises to enhance performance and prevent injuries.",
+        "image": "/images/blog/mobility-training.jpg",
+        "author": {
+            "name": "Training Team"
+        },
+        "category": "Training & Fitness",
+        "type": "article",
+        "createdAt": "2026-02-24T09:30:00Z",
+        "content": "Professional-grade mobility exercises to enhance performance, prevent injuries, and extend your sports career. Includes 90/90 hip stretch, thoracic rotations, and more."
+    },
+    {
+        "id": "p9",
+        "title": "How Sports Communities Are Transforming Urban India",
+        "excerpt": "Reshaping urban India's relationship with fitness and connection through organized sports.",
+        "image": "/images/blog/community-sports.jpg",
+        "author": {
+            "name": "Community Lead"
+        },
+        "category": "Community Impact",
+        "type": "article",
+        "createdAt": "2026-02-24T10:00:00Z",
+        "content": "From Bengaluru running clubs to Mumbai beach volleyball groups, organized sports communities are reshaping urban India's relationship with fitness and connection."
+    },
+    {
+        "id": "p10",
+        "title": "Mental Toughness - What Elite Athletes Know About the Mind",
+        "excerpt": "Learn the mental skills that separate good athletes from great ones.",
+        "image": "/images/blog/mental-toughness.jpg",
+        "author": {
+            "name": "Psychology Desk"
+        },
+        "category": "Mental Health & Sports",
+        "type": "article",
+        "createdAt": "2026-02-24T10:30:00Z",
+        "content": "Learn the mental skills that separate good athletes from great ones. Pre-performance routines, controlled breathing, and reframing negative thoughts."
+    },
+    {
+        "id": "p11",
+        "title": "Nutrition Guide for Weekend Warriors - What the Pros Know",
+        "excerpt": "Practical nutrition advice for recreational athletes and Indian athlete-friendly foods.",
+        "image": "/images/blog/sports-nutrition.jpg",
+        "author": {
+            "name": "Nutrition Team"
+        },
+        "category": "Training & Fitness",
+        "type": "article",
+        "createdAt": "2026-02-24T11:00:00Z",
+        "content": "Practical nutrition advice for recreational athletes. Macronutrient balance, meal timing, hydration strategies, and Indian athlete-friendly foods."
+    },
+    {
+        "id": "p12",
+        "title": "The Rise of Women's Football in Maharashtra",
+        "excerpt": "Maharashtra witnesses a 340% increase in registered female football players.",
+        "image": "/images/blog/womens-football.jpg",
+        "author": {
+            "name": "Sports Analyst"
+        },
+        "category": "Sports Industry",
+        "type": "article",
+        "createdAt": "2026-02-24T11:30:00Z",
+        "content": "Maharashtra witnesses a 340% increase in registered female football players. Breaking barriers, improving infrastructure, and creating opportunities."
+    },
+    {
+        "id": "p13",
+        "title": "How to Choose the Right Coach for Your Sport",
+        "excerpt": "Complete guide to finding the perfect coach, certification criteria, and questions to ask.",
+        "image": "/images/blog/choosing-coach.jpg",
+        "author": {
+            "name": "Coaching Advisor"
+        },
+        "category": "Training & Fitness",
+        "type": "article",
+        "createdAt": "2026-02-24T12:00:00Z",
+        "content": "Complete guide to finding the perfect coach. Certification criteria, questions to ask, red flags to watch for, and when to change coaches."
+    },
+    {
+        "id": "p14",
+        "title": "The Future of Grassroots Sports in India",
+        "excerpt": "Witnessing a revolution in sports at the grassroots level with better infrastructure.",
+        "image": "/images/blog_grassroots.jpg",
+        "author": {
+            "name": "SocioSports Editorial"
+        },
+        "category": "Industry",
+        "type": "article",
+        "createdAt": "2026-02-24T13:00:00Z",
+        "content": "India is witnessing a revolution in sports at the grassroots level. With better infrastructure and digital connectivity..."
+    },
+    {
+        "id": "p15",
+        "title": "Top 5 Nutrition Tips for Young Athletes",
+        "excerpt": "Nutrition tips specifically recommended by experts for developing athletes.",
+        "image": "/images/blog_nutrition.jpg",
+        "author": {
+            "name": "Nutrition Team"
+        },
+        "category": "Health",
+        "type": "article",
+        "createdAt": "2026-02-24T13:30:00Z",
+        "content": "Nutrition plays a pivotal role in athletic development. Here are the top 5 tips recommended by our experts..."
+    },
+    {
+        "id": "p16",
+        "title": "Why Mental Toughness Matters",
+        "excerpt": "Separating the winners from the rest through mental discipline in high-pressure situations.",
+        "image": "/images/blog_mental.jpg",
+        "author": {
+            "name": "Psychology Desk"
+        },
+        "category": "Psychology",
+        "type": "article",
+        "createdAt": "2026-02-24T14:00:00Z",
+        "content": "In high-pressure situations, it is often mental toughness that separates the winners from the rest..."
+    }
+]

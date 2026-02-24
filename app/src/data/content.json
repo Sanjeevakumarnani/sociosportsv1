@@ -1,0 +1,428 @@
+{
+    "home-hero": {
+        "taglines": [
+            {
+                "line1": "PLAY.",
+                "line2": "TRAIN.",
+                "line3": "BELONG."
+            },
+            {
+                "line1": "COMPETE.",
+                "line2": "EXCEL.",
+                "line3": "WIN."
+            },
+            {
+                "line1": "LEARN.",
+                "line2": "GROW.",
+                "line3": "ACHIEVE."
+            },
+            {
+                "line1": "CONNECT.",
+                "line2": "INSPIRE.",
+                "line3": "THRIVE."
+            },
+            {
+                "line1": "DISCOVER.",
+                "line2": "CHALLENGE.",
+                "line3": "SUCCEED."
+            },
+            {
+                "line1": "PRACTICE.",
+                "line2": "PERFECT.",
+                "line3": "PERFORM."
+            }
+        ],
+        "heroImages": [
+            {
+                "src": "hero_action.jpg",
+                "alt": "Hero action",
+                "sport": "Sports"
+            },
+            {
+                "src": "hero_athlete.jpg",
+                "alt": "Athlete performance",
+                "sport": "Athletics"
+            },
+            {
+                "src": "hero_track.jpg",
+                "alt": "Track racing",
+                "sport": "Racing"
+            }
+        ],
+        "stats": [
+            {
+                "value": "95%",
+                "label": "Athletes have ZERO digital presence",
+                "detail": "Talent remains invisible to scouts"
+            },
+            {
+                "value": "143",
+                "label": "Tournaments monthly in Mumbai",
+                "detail": "Most athletes miss 90% of opportunities"
+            },
+            {
+                "value": "80%",
+                "label": "Quit sports by age 15",
+                "detail": "Not from lost passion, but lost direction"
+            },
+            {
+                "value": "50K+",
+                "label": "Unfilled tournament slots",
+                "detail": "Information gap bridging needed"
+            }
+        ]
+    },
+    "home-ecosystem": {
+        "cards": [
+            {
+                "title": "Sports Networking",
+                "subtitle": "Connect. Discover. Grow.",
+                "description": "Build trusted connections with athletes, coaches, and professionals. Share your journey and grow your visibility.",
+                "iconName": "Network",
+                "color": "var(--accent-orange)",
+                "link": "/community",
+                "cta": "Explore Networking",
+                "features": [
+                    "Connect with Pros",
+                    "Discover Opportunities",
+                    "Share Profile"
+                ]
+            },
+            {
+                "title": "Trainers Ecosystem",
+                "subtitle": "Visibility. Credibility. Income.",
+                "description": "Professionalize your coaching career. Get discovered by students and institutions, manage bookings, and track progress.",
+                "iconName": "Activity",
+                "color": "#3b82f6",
+                "link": "/coaches",
+                "cta": "Become a Trainer",
+                "features": [
+                    "Certified Profile",
+                    "Student Mapping",
+                    "Income Tracking"
+                ]
+            },
+            {
+                "title": "Athletes Ecosystem",
+                "subtitle": "Recognition. Opportunities. Career.",
+                "description": "A permanent digital home for your achievements. verified stats, video highlights, and direct access to recruiters.",
+                "iconName": "Trophy",
+                "color": "#10b981",
+                "link": "/athletes",
+                "cta": "Create Profile",
+                "features": [
+                    "Digital Resume",
+                    "Video Uploads",
+                    "Scout Visibility"
+                ]
+            }
+        ]
+    },
+    "home-inspiration": {
+        "heading": "SOME JOURNEYS BEGIN QUIETLY",
+        "subHeading": "But they change everything.",
+        "slides": [
+            {
+                "title": "The Beginning",
+                "text": "There was a penguin who didn't wait to be ready. No applause. No guarantees. Just a belief that standing still wouldn't take him anywhere."
+            },
+            {
+                "title": "The Climb",
+                "text": "Every step felt heavy. Every climb felt uncertain. But with each move forward, confidence followed. That's what building a career in sports really looks like."
+            },
+            {
+                "title": "The Purpose",
+                "text": "Slow days. Hard lessons. Small wins that mean everything. SocioSports is for those moments. When you're unsure, but still moving. When you're learning, growing, and choosing progress over comfort."
+            }
+        ]
+    },
+    "sports-on-wheels": {
+        "features": [
+            {
+                "iconName": "Clock",
+                "title": "60-Minute Setup",
+                "desc": "Rapid deployment infrastructure that turns any vacant space into a professional arena in under an hour."
+            },
+            {
+                "iconName": "Trophy",
+                "title": "Elite Equipment",
+                "desc": "International-grade gear for 12+ sports, from professional boundary ropes to electronic scoring systems."
+            },
+            {
+                "iconName": "Users",
+                "title": "Certified Officials",
+                "desc": "NIS-certified coaches and international-standard referees to manage your tournaments and clinics."
+            },
+            {
+                "iconName": "Shield",
+                "title": "Safety Guaranteed",
+                "desc": "Compliance with international sports safety standards for both equipment and on-ground management."
+            }
+        ],
+        "sectors": [
+            {
+                "id": "residential",
+                "title": "Housing Societies",
+                "image": "/images/sow_01.jpg",
+                "iconName": "Home",
+                "points": [
+                    "Weekend sports carnivals",
+                    "Professional coaching at your doorstep",
+                    "Community bonding events",
+                    "Safe, supervised play for kids"
+                ]
+            },
+            {
+                "id": "educational",
+                "title": "Schools & Colleges",
+                "image": "/images/sow_03.jpg",
+                "iconName": "School",
+                "points": [
+                    "Annual sports day infrastructure",
+                    "Specialized workshop series",
+                    "Inter-school championship hosting",
+                    "Professional match-officiating services"
+                ]
+            },
+            {
+                "id": "corporate",
+                "title": "Corporate Parks",
+                "image": "/images/sow_04.jpg",
+                "iconName": "Briefcase",
+                "points": [
+                    "Employee wellness tournaments",
+                    "Team building through sport",
+                    "Themed sports festivals",
+                    "Full tournament logistics management"
+                ]
+            }
+        ],
+        "eventFlow": [
+            {
+                "step": "01",
+                "title": "Request an Event",
+                "desc": "Tell us your location, audience, and goals."
+            },
+            {
+                "step": "02",
+                "title": "Planning & Customization",
+                "desc": "We design a tailored experience matching your needs."
+            },
+            {
+                "step": "03",
+                "title": "Event Day",
+                "desc": "Our team arrives with Sports-on-Wheels."
+            },
+            {
+                "step": "04",
+                "title": "Execution",
+                "desc": "Professional management ensures smooth operations."
+            }
+        ],
+        "safetyItems": [
+            "Trained coordinators and first-aid support",
+            "Equipment safety checks and maintenance",
+            "Age-appropriate activity planning",
+            "Emergency protocols in place",
+            "Insurance coverage for all participants"
+        ]
+    },
+    "about-us": {
+        "missionPoints": [
+            {
+                "title": "Empowerment",
+                "desc": "Digital identity for athletes.",
+                "iconName": "Award"
+            },
+            {
+                "title": "Sustainability",
+                "desc": "Sustainable sports careers.",
+                "iconName": "Target"
+            },
+            {
+                "title": "Participation",
+                "desc": "Sports on Wheels access.",
+                "iconName": "Users"
+            },
+            {
+                "title": "Revitalization",
+                "desc": "Reviving physical bonding.",
+                "iconName": "Zap"
+            },
+            {
+                "title": "Connectivity",
+                "desc": "Linking the entire network.",
+                "iconName": "Heart"
+            }
+        ],
+        "coreValues": [
+            {
+                "title": "Community First",
+                "desc": "Strengthening real-world bonds.",
+                "iconName": "Users"
+            },
+            {
+                "title": "Health & Wellness",
+                "desc": "Active engagement focus.",
+                "iconName": "Sparkles"
+            },
+            {
+                "title": "Inclusivity",
+                "desc": "Spaces where everyone thrives.",
+                "iconName": "Target"
+            },
+            {
+                "title": "Joy in Movement",
+                "desc": "Accessible fun for all.",
+                "iconName": "Eye"
+            },
+            {
+                "title": "Trust & Safety",
+                "desc": "Managed professional events.",
+                "iconName": "Shield"
+            }
+        ],
+        "companyInfo": [
+            {
+                "label": "Company Name",
+                "value": "ViranAI Solutions"
+            },
+            {
+                "label": "Brand",
+                "value": "SocioSports"
+            },
+            {
+                "label": "Headquarters",
+                "value": "Hyderabad, India"
+            },
+            {
+                "label": "Founded",
+                "value": "2023"
+            }
+        ]
+    },
+    "jobs-page": {
+        "hero": {
+            "title": "BUILD THE FUTURE OF SPORTS.",
+            "description": "Join the team revolutionizing India's sports ecosystem. We are looking for passionate individuals to drive our mission forward."
+        }
+    },
+    "vendors-page": {
+        "hero": {
+            "subtitle": "Partner Gateway",
+            "title": "SCALE YOUR BUSINESS.",
+            "description": "Join India's premier sports ecosystem. Access massive footfall, build institutional credibility, and connect directly with verified athletes."
+        },
+        "benefits": [
+            {
+                "title": "Direct Monetization",
+                "desc": "Turn spectators into customers. Sell gear, supplements, and services directly to an active audience.",
+                "stats": "3-4x ROI"
+            },
+            {
+                "title": "Brand Visibility",
+                "desc": "Position your brand in the heart of high-performance tournament environments across India.",
+                "stats": "5k+ Monthly Reach"
+            },
+            {
+                "title": "Verified Audience",
+                "desc": "Connect with a curated network of professional athletes, certified coaches, and sports enthusiasts.",
+                "stats": "100% Verified Users"
+            }
+        ],
+        "stallTypes": [
+            {
+                "name": "Retail Pop-up",
+                "image": "/images/vendor_retail_indian.png",
+                "desc": "Maximum exposure for sports gear and apparel. Positioned in high-visibility dugout exits.",
+                "features": [
+                    "10x10 FT Tent",
+                    "2 Display Tables",
+                    "Branding Fascia"
+                ]
+            },
+            {
+                "name": "Nutrition Station",
+                "image": "/images/vendor_nutrition_indian.png",
+                "desc": "Located at hydration points. Perfect for energy drinks, snacks, and recovery supplements.",
+                "features": [
+                    "8x8 FT Booth",
+                    "Power Supply (15A)",
+                    "Storage Zone"
+                ]
+            }
+        ],
+        "steps": [
+            {
+                "step": "01",
+                "title": "Register",
+                "desc": "Secure your spot through our digital portal."
+            },
+            {
+                "step": "02",
+                "title": "Approve",
+                "desc": "Our team verifies your business profile."
+            },
+            {
+                "step": "03",
+                "title": "Setup",
+                "desc": "Professional setup conducted before start."
+            },
+            {
+                "step": "04",
+                "title": "Profit",
+                "desc": "Connect and monetize at the event."
+            }
+        ]
+    },
+    "mobile-app": {
+        "hero": {
+            "title": "YOUR SPORTS IN YOUR POCKET.",
+            "subtitle": "Available Now",
+            "description": "The full power of the SocioSports ecosystem. Verified stats, instant bookings, and community connection.",
+            "androidLink": "#",
+            "iosLink": "#"
+        },
+        "modal": {
+            "title": "Shhh... You're Early.",
+            "subtitle": "Stealth Mode",
+            "description": "The ultimate sports ecosystem is currently in Stealth Mode. We are crafting an experience that will redefine how you play. Access is rolling out soon."
+        },
+        "features": [
+            {
+                "title": "Verified Sports ID",
+                "desc": "Your digital passport for tournaments and trials."
+            },
+            {
+                "title": "Smart Alerts",
+                "desc": "Instant notifications for tournament registrations and results."
+            },
+            {
+                "title": "Live Scores",
+                "desc": "Real-time updates from ongoing matches in your network."
+            },
+            {
+                "title": "Easy Booking",
+                "desc": "Book turfs, coaches, and events in 3 taps."
+            }
+        ],
+        "steps": [
+            {
+                "step": "Step 1",
+                "title": "Create Profile"
+            },
+            {
+                "step": "Step 2",
+                "title": "Discover & Connect"
+            },
+            {
+                "step": "Step 3",
+                "title": "Book & Play"
+            },
+            {
+                "step": "Step 4",
+                "title": "Grow & Earn"
+            }
+        ]
+    }
+}

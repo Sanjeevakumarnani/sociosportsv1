@@ -1,0 +1,47 @@
+[
+    {
+        "id": "t1",
+        "name": "Phanindra KKV",
+        "role": "Founder & Chief Executive Officer",
+        "image": "/images/team_phanindra.png",
+        "bio": "IIM Business Management graduate with 15 years of experience. Founder of MaxPark with Revenue of ₹1.6 Cr. Executed Government Projects including ISRO/BDL Project Experience.",
+        "category": "LEADERSHIP",
+        "linkedin": "#"
+    },
+    {
+        "id": "t2",
+        "name": "MD Javeed (Scientist)",
+        "role": "Technology & Innovation Director",
+        "image": "/images/team_javeed.jpg",
+        "bio": "Scientist & Guinness World Record Achiever. 12 International Research Awards & 70 International Research Articles. 12 Patents. Pillars of India Award.",
+        "category": "LEADERSHIP",
+        "linkedin": "#"
+    },
+    {
+        "id": "t3",
+        "name": "M Srinivas (Trainer)",
+        "role": "Head of Sports Events & Training",
+        "image": "",
+        "bio": "Sports Authority Telangana. 15+ Years Experience. Trained 40,000 Athletes. Medal-Winning Trainees. Large Event Specialist from 100 to 10,000 users.",
+        "category": "LEADERSHIP",
+        "linkedin": "#"
+    },
+    {
+        "id": "t4",
+        "name": "Shri Dr. N.S. Dileep, Ph.D.",
+        "role": "Academic & University Sports Advisor",
+        "image": "",
+        "bio": "Professor & Physical Director – Jawaharlal Nehru Technological University (JNTU). A highly respected academician, sports administrator, and physical education leader with decades of experience.",
+        "category": "ADVISOR",
+        "linkedin": "#"
+    },
+    {
+        "id": "t5",
+        "name": "T Vijaya Kumar",
+        "role": "Mentor & Strategic Advisor – Business Growth",
+        "image": "",
+        "bio": "Retired IAS Officer with extensive experience in governance, urban development, and education administration. Served as Commissioner in Education Department, Telangana Government.",
+        "category": "ADVISOR",
+        "linkedin": "#"
+    }
+]

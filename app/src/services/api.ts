@@ -1,83 +1,39 @@
 import { toast } from 'react-hot-toast';
+import sportsProfilesData from '../data/sportsProfiles.json';
+import eventsData from '../data/events.json';
+import jobsData from '../data/jobs.json';
+import postsData from '../data/posts.json';
+import teamData from '../data/team.json';
+import contentData from '../data/content.json';
 
 export const API_URL = (import.meta as any).env.VITE_API_URL || 'http://localhost:5000/api';
 
 export const api = {
     // Auth
     login: async (credentials: any) => {
-        const response = await fetch(`${API_URL}/auth/login`, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify(credentials),
-        });
-        if (!response.ok) {
-            const error = await response.json().catch(() => ({ message: 'Login failed' }));
-            throw new Error(error.message || 'Login failed');
-        }
-        return response.json();
+        // Mock login
+        return { user: { id: '1', name: 'Static User', role: 'ATHLETE' }, token: 'mock-token' };
     },
 
     register: async (userData: any) => {
-        const response = await fetch(`${API_URL}/auth/register`, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify(userData),
-        });
-        if (!response.ok) {
-            const error = await response.json().catch(() => ({ message: 'Registration failed' }));
-            throw new Error(error.message || 'Registration failed');
-        }
-        return response.json();
+        // Mock registration
+        return { user: { id: '1', ...userData }, token: 'mock-token' };
     },
 
-    googleAuth: async (data: { credential?: string, access_token?: string, password?: string }) => {
-        const response = await fetch(`${API_URL}/auth/google-login`, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify(data),
-        });
-        if (!response.ok) {
-            const error = await response.json().catch(() => ({ message: 'Google login failed' }));
-            throw new Error(error.message || 'Google login failed');
-        }
-        return response.json();
+    googleAuth: async (data: any) => {
+        return { user: { id: '1', name: 'Google User' }, token: 'mock-token' };
     },
 
     // OTP
     otp: {
         send: async (email: string, purpose: string) => {
-            const response = await fetch(`${API_URL}/otp/send`, {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({ email, purpose }),
-            });
-            if (!response.ok) {
-                const error = await response.json().catch(() => ({ message: 'Failed to send OTP' }));
-                throw new Error(error.message || error.error || 'Failed to send OTP');
-            }
-            return response.json();
+            return { success: true, message: 'OTP sent (Mock)' };
         },
         sendPhone: async (phone: string, purpose: string) => {
-            const response = await fetch(`${API_URL}/otp/send-phone`, {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({ phone, purpose }),
-            });
-            if (!response.ok) throw new Error('Failed to send OTP to phone');
-            return response.json();
+            return { success: true, message: 'OTP sent to phone (Mock)' };
         },
         verify: async (identifier: string, otp: string, purpose: string, type: 'email' | 'phone' = 'email') => {
-            const body: any = { otp, purpose };
-            if (type === 'email') body.email = identifier;
-            else body.phone = identifier;
-
-            const response = await fetch(`${API_URL}/otp/verify`, {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify(body),
-            });
-            if (!response.ok) return { success: false };
-            return response.json();
+            return { success: true };
         }
     },
 
@@ -136,9 +92,7 @@ export const api = {
 
     // Events
     getEvents: async () => {
-        const response = await fetch(`${API_URL}/events`);
-        if (!response.ok) throw new Error('Failed to fetch events');
-        return response.json();
+        return eventsData;
     },
 
     createEvent: async (eventData: any, token: string) => {
@@ -227,9 +181,7 @@ export const api = {
     // Content (CMS)
     cms: {
         get: async (slug: string) => {
-            const response = await fetch(`${API_URL}/content/${slug}`);
-            if (!response.ok) return null;
-            return response.json();
+            return (contentData as any)[slug] || null;
         },
         update: async (slug: string, data: any, token: string) => {
             const response = await fetch(`${API_URL}/content/${slug}`, {
@@ -247,18 +199,11 @@ export const api = {
 
     // Posts
     getPosts: async (token?: string) => {
-        const headers: any = {};
-        if (token) headers['Authorization'] = `Bearer ${token}`;
-
-        const response = await fetch(`${API_URL}/posts`, { headers });
-        if (!response.ok) throw new Error('Failed to fetch posts');
-        return response.json();
+        return postsData;
     },
 
     getPost: async (id: string) => {
-        const response = await fetch(`${API_URL}/posts/${id}`);
-        // if (!response.ok) throw new Error('Failed to fetch post'); // Optional: handle 404 in UI
-        return response.json();
+        return postsData.find(p => p.id === id) || null;
     },
 
     createPost: async (postData: any, token: string) => {
@@ -298,9 +243,7 @@ export const api = {
 
     // Team
     getTeam: async () => {
-        const response = await fetch(`${API_URL}/team`);
-        if (!response.ok) throw new Error('Failed to fetch team');
-        return response.json();
+        return teamData;
     },
 
     createTeamMember: async (data: any, token: string) => {
@@ -401,9 +344,7 @@ export const api = {
 
     // Jobs
     getJobs: async () => {
-        const response = await fetch(`${API_URL}/jobs`);
-        if (!response.ok) throw new Error('Failed to fetch jobs');
-        return response.json();
+        return jobsData;
     },
 
     getAllJobsAdmin: async (token: string) => {
@@ -689,23 +630,23 @@ export const api = {
     // Sports Profiles (Public Search)
     sportsProfiles: {
         create: async (profileData: any) => {
-            const response = await fetch(`${API_URL}/profiles`, {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify(profileData),
-            });
-            if (!response.ok) throw new Error('Failed to create sports profile');
-            return response.json();
+            // Mock successful creation
+            return { ...profileData, id: Math.random().toString(36).substr(2, 9) };
         },
         search: async (query: string) => {
-            const response = await fetch(`${API_URL}/profiles/search?query=${encodeURIComponent(query)}`);
-            if (!response.ok) throw new Error('Failed to search profiles');
-            return response.json();
+            if (!query || query.trim() === '') {
+                return sportsProfilesData.slice(0, 20);
+            }
+            const searchTerm = query.toLowerCase().trim();
+            return sportsProfilesData.filter(p =>
+                p.sportsId.toLowerCase().includes(searchTerm) ||
+                p.name.toLowerCase().includes(searchTerm)
+            );
         },
         getById: async (id: string) => {
-            const response = await fetch(`${API_URL}/profiles/${id}`);
-            if (!response.ok) throw new Error('Failed to fetch profile');
-            return response.json();
+            const profile = sportsProfilesData.find(p => p.id === id);
+            if (!profile) throw new Error('Failed to fetch profile');
+            return profile;
         }
     },
 

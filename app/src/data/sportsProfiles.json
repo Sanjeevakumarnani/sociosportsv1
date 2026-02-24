@@ -1,0 +1,93 @@
+[
+    {
+        "id": "1",
+        "sportsId": "AT892346",
+        "role": "ATHLETE",
+        "name": "Arjun Verma",
+        "email": "arjun.verma.athlete@gmail.com",
+        "phone": "+91 8XXXXXXXXX",
+        "sport": "Football",
+        "location": "Bengaluru, Karnataka",
+        "age": 22,
+        "height": "175 cm",
+        "weight": "68 kg",
+        "qualifications": "A technically sound central midfielder with 7+ years of competitive football experience across youth leagues, state championships, and semi-professional circuits.",
+        "certificates": "[\"BBA (Sports Management) - Jain University\"]",
+        "image": "https://images.unsplash.com/photo-1543351611-58f69d7c1781?auto=format&fit=crop&q=80&w=400",
+        "achievements": [
+            {
+                "id": "a1",
+                "title": "State Championship MVP",
+                "competitionLevel": "STATE",
+                "eventName": "Karnataka State Football League",
+                "year": 2024,
+                "result": "Winner"
+            }
+        ],
+        "qualificationsList": [
+            {
+                "id": "q1",
+                "type": "EDUCATION",
+                "title": "BBA (Sports Management)",
+                "institution": "Jain University",
+                "status": "COMPLETED"
+            }
+        ]
+    },
+    {
+        "id": "2",
+        "sportsId": "AT630992",
+        "role": "ATHLETE",
+        "name": "Neha Kulkarni",
+        "email": "neha.kulkarni.player@gmail.com",
+        "phone": "+91 9XXXXXXXXX",
+        "sport": "Badminton",
+        "location": "Pune, Maharashtra",
+        "age": 20,
+        "height": "162 cm",
+        "weight": "55 kg",
+        "qualifications": "A disciplined singles badminton player with 6 years of structured training and consistent podium finishes in district and state-level ranking tournaments.",
+        "certificates": "[\"B.Sc. Sports Science - SPPU (Pursuing)\"]",
+        "image": "https://images.unsplash.com/photo-1626244422470-363675688582?auto=format&fit=crop&q=80&w=400"
+    },
+    {
+        "id": "3",
+        "sportsId": "AT908611",
+        "role": "ATHLETE",
+        "name": "Kiran Patel",
+        "email": "kiran.patel.runner@gmail.com",
+        "phone": "+91 7XXXXXXXXX",
+        "sport": "Athletics (400m Sprint)",
+        "location": "Ahmedabad, Gujarat",
+        "age": 23,
+        "height": "178 cm",
+        "weight": "70 kg",
+        "qualifications": "A competitive 400m sprinter with 5+ years of structured training. Known for strong curve running technique and disciplined race strategy.",
+        "certificates": "[\"B.Com - Gujarat University\"]",
+        "image": "https://images.unsplash.com/photo-1461896756970-f49c121b73EF?auto=format&fit=crop&q=80&w=400"
+    },
+    {
+        "id": "4",
+        "sportsId": "AT884714",
+        "role": "ATHLETE",
+        "name": "Rohith Kumar",
+        "email": "shillamanthularohith@gmail.com",
+        "sport": "Volleyball",
+        "location": "Hyderabad",
+        "image": "https://images.unsplash.com/photo-1612872087720-bb876e2e67d1?auto=format&fit=crop&q=80&w=400"
+    },
+    {
+        "id": "5",
+        "sportsId": "CO786473",
+        "role": "COACH",
+        "name": "Sandeep Patil",
+        "email": "sandeep.patil.coach@gmail.com",
+        "phone": "+91 9XXXXXXXXX",
+        "sport": "Football",
+        "profession": "Midfield Development & Tactical Training",
+        "location": "Bengaluru, Karnataka",
+        "qualifications": "AFC-licensed football coach with 10+ years of experience in youth development and semi-professional club environments.",
+        "certificates": "[\"AFC 'B' License\", \"FIFA Grassroots Coaching Certificate\", \"Sports Psychology for Coaches - NIS Patiala\"]",
+        "image": "https://images.unsplash.com/photo-1595152772835-219674b2a8a6?auto=format&fit=crop&q=80&w=400"
+    }
+]

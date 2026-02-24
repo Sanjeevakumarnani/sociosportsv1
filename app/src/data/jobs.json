@@ -1,0 +1,87 @@
+[
+    {
+        "id": "j1",
+        "title": "Head Football Coach (U-16)",
+        "location": "Gachibowli, Hyderabad",
+        "type": "Full-time",
+        "org": "Telangana Sports Academy",
+        "salary": "₹45,000 - ₹60,000/mo",
+        "category": "COACHING_POSITION",
+        "department": "Coaching",
+        "desc": "Lead the U-16 football team through intensive training sessions and competitive league matches. Focus on technical development and tactical awareness.",
+        "requirements": [
+            "AFC 'B' License or equivalent",
+            "3+ years coaching experience",
+            "Strong leadership skills"
+        ],
+        "isActive": true
+    },
+    {
+        "id": "j2",
+        "title": "Sports Physiotherapist",
+        "location": "Jubilee Hills, Hyderabad",
+        "type": "Contract",
+        "org": "Elite Recovery Center",
+        "salary": "₹800/session",
+        "category": "COACHING_POSITION",
+        "department": "Physio",
+        "desc": "Provide specialized physiotherapy and injury prevention services to professional athletes. Manage recovery protocols and conduct assessment sessions.",
+        "requirements": [
+            "BPT/MPT in Sports Physiotherapy",
+            "2+ years experience with athletes",
+            "Expertise in manual therapy"
+        ],
+        "isActive": true
+    },
+    {
+        "id": "j3",
+        "title": "Tournament Operations Manager",
+        "location": "Remote / On-site",
+        "type": "Full-time",
+        "org": "SocioSports Internal",
+        "salary": "₹8,00,000 - ₹12,00,000/yr",
+        "category": "JOIN_SOCIO_SPORTS",
+        "department": "Management",
+        "desc": "Oversee the planning and execution of multiple sports tournaments across India. Manage logistics, vendor relations, and on-ground teams.",
+        "requirements": [
+            "MBA in Sports Management or related field",
+            "5+ years operational experience",
+            "Excellent project management skills"
+        ],
+        "isActive": true
+    },
+    {
+        "id": "j4",
+        "title": "Sports Photographer & Videographer",
+        "location": "Hyderabad (Travel required)",
+        "type": "Part-time",
+        "org": "ProLeagues India",
+        "salary": "₹25,000/event",
+        "category": "JOIN_SOCIO_SPORTS",
+        "department": "Media",
+        "desc": "Capture high-quality action photography and video highlights during tournaments and camps. Edit and produce engaging social media content.",
+        "requirements": [
+            "Portfolio of sports media work",
+            "Own professional gear",
+            "Proficiency in Adobe Creative Suite"
+        ],
+        "isActive": true
+    },
+    {
+        "id": "j5",
+        "title": "Event Coordinator",
+        "org": "SocioSports Operations",
+        "location": "Hyderabad, On-site",
+        "type": "Full-time",
+        "salary": "₹4.5L - ₹6L",
+        "desc": "Manage end-to-end execution of our SportsOnWheels tournaments. Coordinate with vendors, athletes, and ground staff.",
+        "category": "JOIN_SOCIO_SPORTS",
+        "department": "Operations",
+        "requirements": [
+            "3+ years event management experience",
+            "Strong operational leadership skills",
+            "Willingness to travel on weekends"
+        ],
+        "isActive": true
+    }
+]
