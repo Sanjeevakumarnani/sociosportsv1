@@ -49,7 +49,7 @@ const SearchModal: React.FC<SearchModalProps> = ({ isOpen, onClose }) => {
         setSelectedProfile(null);
         try {
             const data = await api.sportsProfiles.search(query);
-            setResults(data);
+            setResults(data as SportsProfile[]);
         } catch (error) {
             console.error(error);
             toast.error('Failed to search');
@@ -62,7 +62,7 @@ const SearchModal: React.FC<SearchModalProps> = ({ isOpen, onClose }) => {
         // Fetch full profile details (which includes extended fields)
         try {
             const fullProfile = await api.sportsProfiles.getById(profile.id);
-            setSelectedProfile(fullProfile);
+            setSelectedProfile(fullProfile as SportsProfile);
         } catch {
             // Fallback to the search result data if getById fails
             setSelectedProfile(profile);

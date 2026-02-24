@@ -45,7 +45,7 @@ const ExploreDirectory = () => {
             const searchResults = await api.sportsProfiles.search(query);
 
             // Handle response structure (check if array or object)
-            const results = Array.isArray(searchResults) ? searchResults : (searchResults.data || []);
+            const results = Array.isArray(searchResults) ? searchResults : ((searchResults as { data?: unknown[] })?.data ?? []);
 
             // Filter by active tab role
             const roleFilter = type === 'athletes' ? 'ATHLETE' : 'TRAINER';

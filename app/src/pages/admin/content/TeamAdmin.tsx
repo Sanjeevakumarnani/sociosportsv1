@@ -20,7 +20,7 @@ const TeamAdmin = () => {
     const fetchMembers = async () => {
         try {
             const data = await api.getTeam();
-            setMembers(data);
+            setMembers((data as TeamMember[]).map((m, i) => ({ ...m, order: (m as { order?: number }).order ?? i })));
         } catch (error) {
             console.error('Failed to fetch team members:', error);
         } finally {

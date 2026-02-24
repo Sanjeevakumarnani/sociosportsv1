@@ -547,7 +547,7 @@ const BlogPostPage = () => {
         // Then try API
         const fetchPost = async () => {
             try {
-                const data = await api.getPost(id);
+                const data = await api.getPost(id) as (Awaited<ReturnType<typeof api.getPost>> & { error?: boolean; gallery?: string }) | null;
                 if (data && !data.error) {
                     setPost(data);
                     // Parse gallery if exists
